@@ -4,202 +4,78 @@ This document records significant development milestones, technical accomplishme
 
 Entries are organized in reverse chronological order, with the most recent developments appearing first.
 
-## December 2, 2026 — Public Project Launch
+## December 5, 2026 — Intelligent Investigation and Project Consolidation
+
+### Intelligent Reasoning and Diagnostics
+
+- Completed the structured five-step diagnostic investigation and reporting framework.
+- Established natural-language recognition of system troubleshooting requests.
+- Implemented bounded diagnostic tool execution.
+- Established a dedicated reporting phase with programmatically enforced tool restrictions.
+- Improved evidence correlation and interpretation.
+- Corrected a narrowly scoped investigation intent-matching defect.
+- Verified application integrity following installation.
+- Successfully demonstrated a live conversational diagnostic report.
+- Preserved existing memory, monitoring, security, and authorization mechanisms.
+
+Offline verification established the intended reporting behavior. Complete trace verification of the successful live investigation remains outstanding.
 
 ### Project Documentation
 
-- Established the official public Nick-AI GitHub repository.
-- Published the project overview and accomplishments.
-- Published comprehensive system architecture documentation.
-- Published Local Codex Bridge documentation.
-- Established an ongoing repository maintenance and community engagement routine.
+- Consolidated the authoritative local project milestone record.
+- Preserved existing development history and recovery copies.
+- Prepared sanitized public documentation.
+- Updated the public GitHub project overview.
+- Established the development changelog as the primary public record of future accomplishments.
+- Distinguished verified results from owner-confirmed accomplishments.
 
-### Network Infrastructure
+### Project Direction
 
-- Installed dual-port 2.5Gb Ethernet connectivity on the main computer.
-- Established dedicated 2.5Gb Ethernet communication between both computers.
-- Verified full-duplex network connectivity.
-- Verified distributed inference following the network upgrade.
-- Observed generation speeds of approximately 32–34 tokens per second, compared with approximately 25 tokens per second previously.
+- Confirmed Cheri as the primary Nick-AI assistant.
+- Retained ChatGPT Work Mode and Local Codex as the preferred development workflow.
+- Deferred direct Cheri-to-Codex integration indefinitely.
+- Retained existing computer-vision capabilities without additional planned development.
+- Established intelligence, diagnostic accuracy, and response-time refinement as continuous improvement objectives.
 
-### Performance Engineering
+## December 4, 2026 — Assistant Intelligence and Remote Diagnostics
 
-- Implemented targeted Cherry Studio tool-discovery improvements.
-- Reduced unnecessary system-monitoring tool calls.
-- Reduced observed input-token consumption from 50,285 to 15,203 tokens.
-- Reduced observed response time from 46.3 to 25.8 seconds.
-- Corrected misleading tool activity labels.
-- Preserved existing authorization safeguards.
+### Native Clock Awareness
 
-Performance measurements represent observed workloads rather than standardized benchmarks.
+- Completed native clock awareness according to owner confirmation.
+- Established natural conversational access to current date and time without unnecessary diagnostic or external search requests.
 
-### Backup and Recovery
+Detailed current-build verification is not independently reproduced in this changelog.
 
-- Expanded backup coverage for newly integrated components.
-- Resolved backup compatibility issues involving temporary runtime files.
-- Successfully executed primary, encrypted secondary, and Ubuntu recovery backup operations.
-- Completed sample restoration verification.
+### Remote Assistant Refinement
 
-Full disaster-recovery testing remains an ongoing verification objective.
+- Refined mobile diagnostic tool selection.
+- Improved separation between memory retrieval, system monitoring, and external web search.
+- Restricted unnecessary external search requests.
+- Prioritized reliable remote access to system health and backup information.
+- Retained desktop-based persistent memory modification.
+- Preserved existing mobile authentication and backend authorization requirements.
 
-## December 1, 2026 — Computer Vision and Remote Administration
+## December 3, 2026 — Assistant Independence and Recovery Improvements
 
-### Computer Vision
+### Cheri Application Independence
 
-- Evaluated native multimodal inference.
-- Identified excessive processing time and resource requirements for routine image analysis.
-- Developed an alternative lightweight CPU-based vehicle-recognition subsystem.
-- Verified on-demand image acquisition and vehicle-detection functionality.
-- Preserved GPU resources for language-model inference.
+- Completed the operational transition from Gwen and Open WebUI to Cheri.
+- Established independent memory and system-monitoring communication.
+- Retired the previous Open WebUI runtime.
+- Preserved historical application data and recovery materials.
+- Verified desktop memory retrieval following retirement.
+- Verified live monitoring of all three GPUs following retirement.
+- Closed obsolete network-scanner retirement according to owner confirmation.
 
-### Remote Administration
+### Monitoring and Interface Refinement
 
-- Established secure remote desktop access to the secondary computer.
-- Configured restricted network access.
-- Verified remote desktop reconnection.
-- Installed approved security updates.
-- Preserved distributed GPU infrastructure.
+- Corrected misleading diagnostic tool activity labels.
+- Established clearer system-status, backup-diagnostic, and service-diagnostic descriptions.
+- Verified live GPU-temperature reporting.
+- Preserved existing application integrity and authorization safeguards.
+- Avoided unnecessary service restarts and infrastructure modifications.
 
-## November 30, 2026 — Secure Automation and Mobile Integration
+### Development Infrastructure Recovery
 
-### Secure Automation
-
-- Integrated independently authorized physical automation with Cheri.
-- Verified desktop authorization and physical operation.
-- Preserved existing safety controls.
-- Prevented automatic approval of consequential physical operations.
-
-### Mobile Integration
-
-- Established authenticated Android connectivity.
-- Integrated restricted remote MCP tools.
-- Verified persistent memory retrieval through the mobile interface.
-- Established mobile access to selected read-only capabilities.
-
-Mobile memory modification and physical automation remain under development.
-
-## November 29, 2026 — Cheri Assistant Development
-
-### Conversational Interface
-
-- Established Cherry Studio as the primary conversational interface.
-- Introduced Cheri as the primary Nick-AI assistant.
-- Preserved Gwen and Open WebUI as an alternative interface.
-- Established independent desktop application launching.
-
-### Persistent Memory
-
-- Integrated existing Mem0 and Qdrant infrastructure.
-- Verified memory saving, retrieval, correction, and targeted forgetting.
-- Preserved existing persistent information.
-- Integrated self-hosted SearXNG web search.
-
-### System Monitoring
-
-- Integrated restricted system-monitoring tools.
-- Expanded monitoring to both computers and all three GPUs.
-- Established hardware, storage, backup, and service-health reporting.
-- Verified live system-monitoring functionality.
-
-### Development Integration
-
-- Investigated direct Cherry Studio communication with Local Codex.
-- Identified an authorization-host limitation.
-- Deferred approval-dependent execution rather than bypassing security requirements.
-
-## November 28, 2026 — Distributed GPU Inference
-
-### Computing Infrastructure
-
-- Established distributed inference across two Ubuntu computers.
-- Integrated one NVIDIA RTX 4070 Ti SUPER and two NVIDIA GTX 1070 graphics cards.
-- Achieved 32 GB of nominal distributed GPU memory.
-- Established secure llama.cpp RPC communication.
-- Configured persistent inference services.
-
-### Language Model
-
-- Deployed Qwen3.5-35B-A3B using Q6_K quantization.
-- Established a 32,768-token context configuration.
-- Verified distributed inference across all three GPUs.
-- Verified authenticated inference-server access.
-- Observed generation speeds of approximately 25 tokens per second.
-
-### Application Infrastructure
-
-- Upgraded Open WebUI.
-- Preserved existing memory and tool integrations.
-- Evaluated response-latency improvements.
-- Retained verified recovery and rollback options.
-
-## November 2026 — Foundational Development
-
-### Local Codex Bridge
-
-- Developed a custom integration between ChatGPT Work Mode and Local Codex.
-- Established a coordinated AI-assisted development workflow.
-- Reduced repetitive manual communication between development environments.
-- Established human-authorization requirements for consequential operations.
-- Documented session-availability and authorization limitations.
-
-### Persistent Memory Infrastructure
-
-- Established durable cross-conversation memory.
-- Integrated Mem0 and Qdrant.
-- Developed memory-management capabilities.
-- Improved targeted memory retrieval and response relevance.
-- Established persistent storage separate from the operating-system drive.
-
-### Backup Infrastructure
-
-- Established automated primary backups.
-- Established encrypted secondary backup infrastructure.
-- Configured dedicated recovery storage.
-- Developed backup-health reporting.
-- Verified selected encryption, recovery, and restoration capabilities.
-
-### Project Operating Principles
-
-- Established human control over consequential decisions.
-- Prioritized protection of working systems.
-- Established read-only investigation before modification.
-- Required verified recovery procedures before consequential changes.
-- Established persistent project documentation requirements.
-- Prioritized simplicity, security, and efficient resource utilization.
-
-## Upcoming Development
-
-The following items represent planned development rather than completed functionality.
-
-- Secure mobile physical automation with explicit human authorization.
-- Mobile persistent memory management.
-- Remote on-demand vehicle recognition.
-- Continued backup coverage and restoration verification.
-- Automatic vehicle-arrival notifications.
-- Familiar-vehicle recognition.
-- System organization and housekeeping.
-
-### Continuous Improvement
-
-- Assistant responsiveness and performance.
-- Elimination of unnecessary processing.
-- Security and authorization safeguards.
-- Technical documentation.
-- GitHub maintenance and community engagement.
-- Preparation of selected components for potential open-source release.
-
-## Release Policy
-
-Nick-AI is an actively developed project.
-
-Development milestones documented here do not necessarily represent formal software releases.
-
-Source-code publication will follow appropriate security, privacy, dependency, and licensing reviews.
-
-Known limitations and outstanding verification requirements will remain documented.
-
----
-
-**Nick-AI**
-
-*Local Intelligence. Personal Assistance. Human Control.*
+- Completed a dedicated encrypted Local Codex Bridge recovery backup.
+- Verified archive contents and integrity
